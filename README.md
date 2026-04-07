@@ -116,3 +116,7 @@ Response:
 
 - This is a **Phase 1 stateless MVP** (no authentication, no database).
 - The scoring logic is modular and can later be replaced with richer NLP/ML models.
+<<<<<<< codex/develop-resume-analyzer-web-application
+- Backend guarantees at least **4 suggestions** (up to 10) in analysis output.
+=======
+>>>>>>> main

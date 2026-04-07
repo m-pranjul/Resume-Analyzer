@@ -147,6 +147,38 @@ def score_resume(resume_text: str, job_description: str | None) -> dict:
             )
         )
 
+<<<<<<< codex/develop-resume-analyzer-web-application
+    fallback_pool = [
+        Suggestion(
+            priority="medium",
+            category="Formatting",
+            message="Use consistent date formats and alignment across all sections.",
+        ),
+        Suggestion(
+            priority="medium",
+            category="Skills",
+            message="Group technical and domain skills to improve recruiter scan speed.",
+        ),
+        Suggestion(
+            priority="low",
+            category="Clarity",
+            message="Keep bullets concise: one achievement per bullet with a clear outcome.",
+        ),
+        Suggestion(
+            priority="low",
+            category="ATS Optimization",
+            message="Avoid graphics-heavy templates and use standard headings for better parsing.",
+        ),
+    ]
+
+    for fallback in fallback_pool:
+        if len(suggestions) >= 4:
+            break
+        if all(existing.category != fallback.category for existing in suggestions):
+            suggestions.append(fallback)
+
+=======
+>>>>>>> main
     return {
         "ats_score": max(0, min(100, final_score)),
         "section_scores": {
