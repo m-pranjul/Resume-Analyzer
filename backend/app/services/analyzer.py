@@ -147,6 +147,7 @@ def score_resume(resume_text: str, job_description: str | None) -> dict:
             )
         )
 
+<<<<<<< codex/develop-resume-analyzer-web-application
     fallback_pool = [
         Suggestion(
             priority="medium",
@@ -176,6 +177,8 @@ def score_resume(resume_text: str, job_description: str | None) -> dict:
         if all(existing.category != fallback.category for existing in suggestions):
             suggestions.append(fallback)
 
+=======
+>>>>>>> main
     return {
         "ats_score": max(0, min(100, final_score)),
         "section_scores": {

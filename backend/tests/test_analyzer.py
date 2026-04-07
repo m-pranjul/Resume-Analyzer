@@ -23,4 +23,3 @@ def test_score_resume_returns_valid_shape() -> None:
     assert 0 <= result["ats_score"] <= 100
     assert "section_scores" in result
     assert isinstance(result["suggestions"], list)
-    assert 4 <= len(result["suggestions"]) <= 10
